@@ -1,0 +1,30 @@
+{
+  "id": "/one-more-night-game/",
+  "name": "One More Night – The Game",
+  "short_name": "One More Night",
+  "start_url": "/one-more-night-game/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#062662",
+  "icons": [
+    {
+      "src": "/one-more-night-game/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/one-more-night-game/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/one-more-night-game/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "scope": "/one-more-night-game/"
+}

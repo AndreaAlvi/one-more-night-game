@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="/one-more-night-game/one-more-night.webmanifest">
+    <meta name="theme-color" content="#091912">
+    <link rel="icon" type="image/png" sizes="32x32" href="/one-more-night-game/icons/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/one-more-night-game/icons/apple-touch-icon.png">
+    <title>One More Night – The Game</title>
+    <script>
+      history.replaceState(history.state, '', location.pathname); document.documentElement.setAttribute('data-startup', '');
+    </script>
+    <style>html[data-startup]{background:#071638}#startup{display:none}html[data-startup] #startup{z-index:50;color:#fff;text-align:center;font:900 clamp(14px,3.8vw,21px)/1.2 Cruyff Home,system-ui,sans-serif;display:block;position:fixed;inset:0;overflow:hidden}.startup-backdrop{background:radial-gradient(at 50% 37%,#183b79,#071638 72%);position:absolute;inset:0}.startup-bands{background:#274a8715;position:absolute;inset:0;overflow:hidden;-webkit-mask-image:linear-gradient(132deg,#0000 26%,#000 26% 32%,#0000 32% 65%,#000 65% 72%,#0000 72%);mask-image:linear-gradient(132deg,#0000 26%,#000 26% 32%,#0000 32% 65%,#000 65% 72%,#0000 72%)}.startup-bands:after{content:"";background:repeating-linear-gradient(42deg,#31538e04 0,#31538e29 90px,#31538e04 180px);animation:13s linear infinite startup-slide;position:absolute;inset:-180px}#startup .startup-logo{z-index:1;aspect-ratio:620/470;pointer-events:none;width:min(60vw,37vh,360px);position:absolute;top:43%;left:50%;transform:translate(-50%,-50%)}.startup-logo img{width:100%;height:auto;position:absolute;inset:0}.startup-ball{clip-path:inset(0 0 60%);transform-origin:64% 18%}.startup-wordmark{clip-path:inset(40% 0 0)}.startup-particles{pointer-events:none;opacity:.5;background:radial-gradient(circle at 21% 29%,#ffc640 1px,#0000 2.5px),radial-gradient(circle at 80% 47%,#fff2aa 1px,#0000 2.5px),radial-gradient(circle at 68% 63%,#ffc640 1px,#0000 3px),radial-gradient(circle at 29% 67%,#ffc640 1px,#0000 2.5px),radial-gradient(circle at 61% 16%,#ffc640 1px,#0000 2.5px),radial-gradient(circle at 42% 73%,#ffc640 1px,#0000 2.5px),radial-gradient(circle at 13% 54%,#ffda58 1px,#0000 2px),radial-gradient(circle at 88% 25%,#ffda58 1px,#0000 2px),radial-gradient(circle at 51% 58%,#ffe994 1px,#0000 2px);animation:6s ease-in-out infinite alternate startup-drift;position:absolute;inset:0}.startup-progress,#startup .startup-continue span,.startup-error{top:min(80%, calc(100% - env(safe-area-inset-bottom) - 48px));width:min(75%,360px);position:absolute;left:50%;transform:translate(-50%,-50%)}.startup-progress{gap:.55rem;display:grid}.startup-progress progress{appearance:none;color:#ffda58;background:#ffffff25;border:0;border-radius:6px;width:100%;height:7px;display:block}.startup-progress progress::-webkit-progress-bar{background:#ffffff25;border-radius:6px}.startup-progress progress::-webkit-progress-value{background:#ffda58;border-radius:6px}.startup-progress progress::-moz-progress-bar{background:#ffda58;border-radius:6px}.startup-percent,#startup .startup-continue{color:#ffda58}#startup .startup-continue{z-index:2;width:100%;height:100%;font:inherit;cursor:pointer;touch-action:manipulation;background:0 0;border:0;border-radius:0;margin:0;padding:0;display:none;position:absolute;inset:0}#startup .startup-continue:focus{outline:none}#startup .startup-continue:focus-visible span{text-underline-offset:.35em;text-decoration:underline}#startup[data-state=entering] .startup-continue{visibility:hidden}#startup:is([data-state=ready],[data-state=entering]) .startup-continue{display:block}#startup[data-state=ready] .startup-continue span{animation:.2s .12s both startup-appear,2s ease-in-out .32s infinite alternate startup-pulse}#startup:not([data-state=loading]) .startup-progress{animation:.15s ease-out both startup-hide}.startup-error{display:none}#startup[data-state=error] .startup-error{display:block}#startup .startup-error button{color:#082458;font:inherit;cursor:pointer;background:#ffda58;border:0;border-radius:7px;padding:.7rem 1.25rem;position:static}@keyframes startup-hide{to{opacity:0;visibility:hidden}}@keyframes startup-appear{0%{opacity:0}to{opacity:.45}}@keyframes startup-pulse{0%{opacity:.45}to{opacity:1}}@keyframes startup-slide{to{transform:translate(120.444px,-133.766px)}}@keyframes startup-drift{to{opacity:.85;transform:translateY(-9px)}}@media (prefers-reduced-motion:reduce){#startup .startup-particles,#startup .startup-bands:after,#startup[data-state=ready] .startup-continue span{animation:none}#startup:not([data-state=loading]) .startup-progress{animation-duration:0s}}</style>
+    <script type="module" crossorigin src="/one-more-night-game/assets/index-B3c5F1uR.js"></script>
+    <link rel="stylesheet" crossorigin href="/one-more-night-game/assets/index-CxTWxDjh.css">
+  <meta name="omn-cache-build" content="ba112fc591f804d92169">
+</head>
+  <body>
+    <main class="viewport viewport--app">
+      <section id="startup" data-state="loading" aria-label="Avvio del gioco">
+        <div class="startup-backdrop" aria-hidden="true">
+          <div class="startup-bands"></div>
+          <div class="startup-particles"></div>
+        </div>
+        <div class="startup-logo" role="img" aria-label="One More Night – The Game">
+          <img class="startup-wordmark" src="/one-more-night-game/assets/logo-DSFM-H9C.webp" alt="" fetchpriority="high">
+          <img class="startup-ball" src="/one-more-night-game/assets/logo-DSFM-H9C.webp" alt="" fetchpriority="high">
+        </div>
+        <div class="startup-progress">
+          <span>CARICAMENTO...</span>
+          <progress aria-label="Caricamento" max="100" value="0"></progress>
+          <span class="startup-percent">0%</span>
+        </div>
+        <button class="startup-continue" type="button"><span>TOCCA PER CONTINUARE</span></button>
+        <div class="startup-error">
+          <p>CARICAMENTO NON RIUSCITO</p>
+          <button type="button" onclick="location.reload()">RIPROVA</button>
+        </div>
+      </section>
+      <script>
+        if (document.documentElement.hasAttribute('data-startup')) {
+          requestAnimationFrame(() => requestAnimationFrame(() => performance.mark('omn:startup:first-frame')));
+          const screen = document.querySelector('#startup');
+          const deadline = setTimeout(() => {
+            if (screen.dataset.state === 'loading') screen.dataset.state = 'error';
+          }, 20000);
+          screen.addEventListener('omn:startup-managed', () => clearTimeout(deadline), { once: true });
+        }
+      </script>
+      <section class="stage gameplay" hidden aria-labelledby="title">
+        <div id="game" aria-hidden="true"></div>
+        <div id="power-glow" aria-hidden="true"></div>
+        <header class="game-heading">
+          <h1 id="title">ONE MORE NIGHT <span>– THE GAME</span></h1>
+          <p>v0.0.58b <span id="trial-label" hidden></span></p>
+          <p id="render-build" hidden></p>
+        </header>
+        <p id="distance" aria-label="Distanza">0 m</p>
+        <div id="round-panel">
+          <h2 id="round-title" hidden>Game over</h2>
+          <p id="final-distance" hidden></p>
+          <p id="controls-hint">Scorri per schivare · Tocca per usare il potere</p>
+          <label id="power-lab-controls" hidden>Scenario effetti
+            <select id="power-lab-scenario"></select>
+          </label>
+          <div id="roster-pick" hidden>
+            <label for="character">Personaggio</label>
+            <select id="character"></select>
+            <p id="character-detail"></p>
+          </div>
+          <button id="round-action" type="button" disabled>Tocca per iniziare</button>
+        </div>
+        <div id="debug-status" hidden></div>
+        <p id="power-mode" hidden></p>
+        <p id="power-transition" hidden></p>
+        <button id="change-character" type="button" hidden>Cambia personaggio</button>
+        <div id="power-indicator" role="img" hidden>
+          <span class="power-icon" aria-hidden="true"></span>
+          <span class="power-value" aria-hidden="true"></span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
